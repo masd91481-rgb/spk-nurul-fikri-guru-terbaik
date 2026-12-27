@@ -165,7 +165,7 @@ export default function DashboardView({ onNavigate }) {
                       </td>
                       <td>
                         <div style={{ fontWeight: 600 }}>{item.guruNama}</div>
-                        <div style={{ fontSize: '11px', color: 'var(--color-text-muted)' }}>ID: {item.guruId}</div>
+                        <div style={{ fontSize: '11px', color: 'var(--color-text-muted)', whiteSpace: 'nowrap' }}>ID: {item.guruId}</div>
                       </td>
                       <td>{item.guruMapel}</td>
                       <td style={{ textAlign: 'center' }}>
