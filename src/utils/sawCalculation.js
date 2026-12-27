@@ -167,20 +167,21 @@ export function calculateSaw(guruList, kriteriaList, penilaianMap) {
   });
 
   // Urutkan nilai preferensi V_i dari tertinggi ke terendah
-  const sortedRankings = [...preferenceScores]
-    .sort((a, b) => b.preferenceScore - a.preferenceScore)
-    .map((item, index) => {
-      let recommendationStatus = 'Direkomendasikan';
-      if (index === 0) recommendationStatus = 'Sangat Direkomendasikan (Peringkat 1)';
-      else if (index <= 2) recommendationStatus = 'Direkomendasikan (Top 3)';
-      else recommendationStatus = 'Cukup';
+  const sortedByScore = [...preferenceScores].sort((a, b) => b.preferenceScore - a.preferenceScore);
+  const topScore = sortedByScore[0]?.preferenceScore;
 
-      return {
-        ...item,
-        rank: index + 1,
-        recommendationStatus
-      };
-    });
+  const sortedRankings = sortedByScore.map((item, index) => {
+    const isTopRank = index === 0 || (topScore !== undefined && item.preferenceScore === topScore);
+    let recommendationStatus = 'Cukup';
+    if (isTopRank) recommendationStatus = 'Sangat Direkomendasikan';
+    else if (index <= 2) recommendationStatus = 'Direkomendasikan';
+
+    return {
+      ...item,
+      rank: index + 1,
+      recommendationStatus
+    };
+  });
 
   return {
     isValid: true,

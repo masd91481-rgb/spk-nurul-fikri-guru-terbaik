@@ -151,7 +151,7 @@ export default function DashboardView({ onNavigate }) {
                   <th>Nama Guru</th>
                   <th>Mata Pelajaran</th>
                   <th style={{ textAlign: 'center' }}>Nilai Preferensi (V)</th>
-                  <th>Status Rekomendasi</th>
+                  <th style={{ textAlign: 'center' }}>Status Rekomendasi</th>
                 </tr>
               </thead>
               <tbody>
@@ -177,8 +177,8 @@ export default function DashboardView({ onNavigate }) {
                           {item.preferenceScore.toFixed(4)}
                         </strong>
                       </td>
-                      <td>
-                        <span className={`badge ${item.rank === 1 ? 'badge-rank-1' : item.rank <= 3 ? 'badge-success' : 'badge-phase'}`}>
+                      <td style={{ textAlign: 'center' }}>
+                        <span className={`badge ${item.recommendationStatus === 'Sangat Direkomendasikan' ? 'badge-rank-1' : item.rank <= 3 ? 'badge-success' : 'badge-phase'}`}>
                           {item.recommendationStatus}
                         </span>
                       </td>

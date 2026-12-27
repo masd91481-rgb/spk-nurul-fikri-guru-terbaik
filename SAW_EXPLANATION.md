@@ -218,9 +218,9 @@ Mengurutkan nilai $V_i$ dari tertinggi ke terendah:
 
 | Peringkat | ID Guru | Nama Guru | Mata Pelajaran | Nilai Preferensi ($V$) | Status Rekomendasi |
 |:---:|:---:|:---|:---|:---:|:---|
-| **1** | G-001 | **Ahmad Fauzi, M.Pd.** | Matematika Saintek | **1.0000** | Sangat Direkomendasikan (Peringkat 1) |
-| **2** | G-002 | **Siti Nurhaliza, S.Si.** | Fisika | **0.9396** | Direkomendasikan (Top 3) |
-| **3** | G-005 | **Rizky Pratama, M.Kom.** | Biologi & TPS | **0.8991** | Direkomendasikan (Top 3) |
+| **1** | G-001 | **Ahmad Fauzi, M.Pd.** | Matematika Saintek | **1.0000** | Sangat Direkomendasikan |
+| **2** | G-002 | **Siti Nurhaliza, S.Si.** | Fisika | **0.9396** | Direkomendasikan |
+| **3** | G-005 | **Rizky Pratama, M.Kom.** | Biologi & TPS | **0.8991** | Direkomendasikan |
 | **4** | G-003 | **Budi Santoso, S.Pd.** | Kimia | **0.8558** | Cukup |
 | **5** | G-004 | **Dewi Lestari, S.S.** | Bahasa Inggris | **0.8057** | Cukup |
 

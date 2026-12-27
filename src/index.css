@@ -464,9 +464,13 @@ html, body {
 /* Two Column Layout */
 .dashboard-columns {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
+  grid-template-columns: 1.45fr 1fr;
   gap: 24px;
   margin-bottom: 28px;
+}
+
+.dashboard-columns > * {
+  min-width: 0;
 }
 
 /* Data Table */
@@ -511,11 +515,18 @@ html, body {
 .badge {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   gap: 5px;
-  padding: 3px 9px;
+  padding: 4px 10px;
   border-radius: var(--radius-full);
   font-size: 11.5px;
   font-weight: 600;
+  line-height: 1.3;
+}
+
+.modern-table .badge {
+  white-space: nowrap;
 }
 
 .badge-benefit {
@@ -563,6 +574,7 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
   transition: var(--transition-normal);
 }
 
@@ -575,6 +587,7 @@ html, body {
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
 }
 
 .crit-code {
@@ -596,6 +609,7 @@ html, body {
   font-weight: 700;
   font-size: 13px;
   color: var(--color-navy);
+  flex-shrink: 0;
 }
 
 /* Workflow Flowchart */

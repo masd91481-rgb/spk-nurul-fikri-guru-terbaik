@@ -446,7 +446,7 @@ export default function PerhitunganSawView({ onNavigate }) {
                       </strong>
                     </td>
                     <td style={{ textAlign: 'center' }}>
-                      <span className={`badge ${item.rank === 1 ? 'badge-rank-1' : item.rank <= 3 ? 'badge-success' : 'badge-phase'}`}>
+                      <span className={`badge ${item.recommendationStatus === 'Sangat Direkomendasikan' ? 'badge-rank-1' : item.rank <= 3 ? 'badge-success' : 'badge-phase'}`}>
                         {item.recommendationStatus}
                       </span>
                     </td>
