@@ -951,9 +951,9 @@ html, body {
   padding: 2px 6px;
 }
 
-.search-input {
+.form-input.search-input {
   padding-left: 38px;
-  padding-right: 32px;
+  padding-right: 34px;
 }
 
 .filter-select-box {
@@ -969,8 +969,9 @@ html, body {
   pointer-events: none;
 }
 
-.filter-select {
+.form-select.filter-select {
   padding-left: 36px;
+  padding-right: 28px;
 }
 
 /* Form Controls */
